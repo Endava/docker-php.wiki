@@ -1,4 +1,4 @@
-**Update 2023/03/03: When deprecating https://github.com/exozet/docker-php-fpm we had a list of todos and thoughts about how it should work. The final result was happen to appear at https://github.com/Endava/docker-php, but still we want to leave those for you to be able to see the reasoning behind what we did.
+**Update 2023/03/03**: When deprecating https://github.com/exozet/docker-php-fpm we had a list of todos and thoughts about how it should work. The final result was happen to appear at https://github.com/Endava/docker-php, but still we want to leave those for you to be able to see the reasoning behind what we did.
 
 # Finished! Todo List for the Draft
 
